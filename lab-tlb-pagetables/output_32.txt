@@ -1,0 +1,1549 @@
+Starting translation with 2-level PT + TLB (16-entry LRU)
+
+PAGE FAULT: VA 0x7005fe1d → allocating frame
+VA: 0x7005fe1d → PA: 0x007bae1d
+PAGE FAULT: VA 0x700cbea3 → allocating frame
+VA: 0x700cbea3 → PA: 0x00d07ea3
+PAGE FAULT: VA 0x700f3620 → allocating frame
+VA: 0x700f3620 → PA: 0x00c36620
+PAGE FAULT: VA 0x7002ef59 → allocating frame
+VA: 0x7002ef59 → PA: 0x00e10f59
+PAGE FAULT: VA 0x700bb63f → allocating frame
+VA: 0x700bb63f → PA: 0x0052e63f
+PAGE FAULT: VA 0x700c799d → allocating frame
+VA: 0x700c799d → PA: 0x0017399d
+PAGE FAULT: VA 0x7009941a → allocating frame
+VA: 0x7009941a → PA: 0x00c1441a
+PAGE FAULT: VA 0x70098cb2 → allocating frame
+VA: 0x70098cb2 → PA: 0x00473cb2
+PAGE FAULT: VA 0x70027f0d → allocating frame
+VA: 0x70027f0d → PA: 0x007fef0d
+PAGE FAULT: VA 0x70072221 → allocating frame
+VA: 0x70072221 → PA: 0x00a2b221
+VA: 0x70027ef4 → PA: 0x007feef4
+PAGE FAULT: VA 0x7001997f → allocating frame
+VA: 0x7001997f → PA: 0x002ed97f
+PAGE FAULT: VA 0x7000ede9 → allocating frame
+VA: 0x7000ede9 → PA: 0x00407de9
+PAGE FAULT: VA 0x70075915 → allocating frame
+VA: 0x70075915 → PA: 0x002da915
+PAGE FAULT: VA 0x700ddbdb → allocating frame
+VA: 0x700ddbdb → PA: 0x0010dbdb
+PAGE FAULT: VA 0x700556de → allocating frame
+VA: 0x700556de → PA: 0x003a96de
+VA: 0x70099e2a → PA: 0x00c14e2a
+PAGE FAULT: VA 0x7002492e → allocating frame
+VA: 0x7002492e → PA: 0x003e992e
+PAGE FAULT: VA 0x700b5443 → allocating frame
+VA: 0x700b5443 → PA: 0x00044443
+PAGE FAULT: VA 0x700a6a0a → allocating frame
+VA: 0x700a6a0a → PA: 0x00122a0a
+PAGE FAULT: VA 0x70005450 → allocating frame
+VA: 0x70005450 → PA: 0x002e5450
+VA: 0x7000e70f → PA: 0x0040770f
+PAGE FAULT: VA 0x700f84c0 → allocating frame
+VA: 0x700f84c0 → PA: 0x0021d4c0
+PAGE FAULT: VA 0x700b8d4e → allocating frame
+VA: 0x700b8d4e → PA: 0x00872d4e
+PAGE FAULT: VA 0x700d51af → allocating frame
+VA: 0x700d51af → PA: 0x00c9e1af
+PAGE FAULT: VA 0x700f044f → allocating frame
+VA: 0x700f044f → PA: 0x006a444f
+PAGE FAULT: VA 0x700365bd → allocating frame
+VA: 0x700365bd → PA: 0x003ed5bd
+PAGE FAULT: VA 0x70000330 → allocating frame
+VA: 0x70000330 → PA: 0x00acc330
+VA: 0x7002e8c1 → PA: 0x00e108c1
+PAGE FAULT: VA 0x700fe019 → allocating frame
+VA: 0x700fe019 → PA: 0x00d13019
+VA: 0x7002ef39 → PA: 0x00e10f39
+PAGE FAULT: VA 0x7009e134 → allocating frame
+VA: 0x7009e134 → PA: 0x00931134
+PAGE FAULT: VA 0x7004de2d → allocating frame
+VA: 0x7004de2d → PA: 0x00abce2d
+PAGE FAULT: VA 0x7009c954 → allocating frame
+VA: 0x7009c954 → PA: 0x003db954
+PAGE FAULT: VA 0x70086567 → allocating frame
+VA: 0x70086567 → PA: 0x00601567
+PAGE FAULT: VA 0x70001cf1 → allocating frame
+VA: 0x70001cf1 → PA: 0x00e2ccf1
+PAGE FAULT: VA 0x7006e93f → allocating frame
+VA: 0x7006e93f → PA: 0x0047293f
+VA: 0x70005e76 → PA: 0x002e5e76
+PAGE FAULT: VA 0x7004a8df → allocating frame
+VA: 0x7004a8df → PA: 0x008f08df
+VA: 0x7008657a → PA: 0x0060157a
+VA: 0x7009ca26 → PA: 0x003dba26
+PAGE FAULT: VA 0x700665d4 → allocating frame
+VA: 0x700665d4 → PA: 0x00fea5d4
+PAGE FAULT: VA 0x70023b5d → allocating frame
+VA: 0x70023b5d → PA: 0x00d91b5d
+PAGE FAULT: VA 0x7000bf24 → allocating frame
+VA: 0x7000bf24 → PA: 0x0081df24
+VA: 0x7004ac9f → PA: 0x008f0c9f
+PAGE FAULT: VA 0x700f9480 → allocating frame
+VA: 0x700f9480 → PA: 0x009a7480
+PAGE FAULT: VA 0x7005dc9e → allocating frame
+VA: 0x7005dc9e → PA: 0x00b1bc9e
+PAGE FAULT: VA 0x7003b96e → allocating frame
+VA: 0x7003b96e → PA: 0x00ef396e
+PAGE FAULT: VA 0x70074c10 → allocating frame
+VA: 0x70074c10 → PA: 0x003b7c10
+PAGE FAULT: VA 0x7001731f → allocating frame
+VA: 0x7001731f → PA: 0x0080b31f
+PAGE FAULT: VA 0x700c9014 → allocating frame
+VA: 0x700c9014 → PA: 0x00eae014
+VA: 0x7009e4e8 → PA: 0x009314e8
+PAGE FAULT: VA 0x700331dd → allocating frame
+VA: 0x700331dd → PA: 0x008e41dd
+PAGE FAULT: VA 0x70061e90 → allocating frame
+VA: 0x70061e90 → PA: 0x00c10e90
+PAGE FAULT: VA 0x70083a4d → allocating frame
+VA: 0x70083a4d → PA: 0x001b7a4d
+PAGE FAULT: VA 0x700fbb50 → allocating frame
+VA: 0x700fbb50 → PA: 0x00ff2b50
+PAGE FAULT: VA 0x70097a87 → allocating frame
+VA: 0x70097a87 → PA: 0x00d72a87
+PAGE FAULT: VA 0x700777dc → allocating frame
+VA: 0x700777dc → PA: 0x00e977dc
+VA: 0x7000be42 → PA: 0x0081de42
+PAGE FAULT: VA 0x700dc250 → allocating frame
+VA: 0x700dc250 → PA: 0x00f83250
+PAGE FAULT: VA 0x7009b880 → allocating frame
+VA: 0x7009b880 → PA: 0x00bcd880
+PAGE FAULT: VA 0x700ae28a → allocating frame
+VA: 0x700ae28a → PA: 0x00ee728a
+PAGE FAULT: VA 0x7002ba77 → allocating frame
+VA: 0x7002ba77 → PA: 0x00b25a77
+PAGE FAULT: VA 0x7007353e → allocating frame
+VA: 0x7007353e → PA: 0x003b653e
+PAGE FAULT: VA 0x70010a73 → allocating frame
+VA: 0x70010a73 → PA: 0x00a82a73
+PAGE FAULT: VA 0x70003655 → allocating frame
+VA: 0x70003655 → PA: 0x00b62655
+PAGE FAULT: VA 0x700f2ea2 → allocating frame
+VA: 0x700f2ea2 → PA: 0x00d33ea2
+PAGE FAULT: VA 0x700f1342 → allocating frame
+VA: 0x700f1342 → PA: 0x006b8342
+PAGE FAULT: VA 0x700f733a → allocating frame
+VA: 0x700f733a → PA: 0x007f233a
+PAGE FAULT: VA 0x7009033a → allocating frame
+VA: 0x7009033a → PA: 0x0007033a
+PAGE FAULT: VA 0x700cef32 → allocating frame
+VA: 0x700cef32 → PA: 0x00068f32
+PAGE FAULT: VA 0x70062aaa → allocating frame
+VA: 0x70062aaa → PA: 0x008a0aaa
+VA: 0x7004dfb2 → PA: 0x00abcfb2
+PAGE FAULT: VA 0x70004165 → allocating frame
+VA: 0x70004165 → PA: 0x002aa165
+VA: 0x70019010 → PA: 0x002ed010
+VA: 0x7003b1bd → PA: 0x00ef31bd
+PAGE FAULT: VA 0x700af29e → allocating frame
+VA: 0x700af29e → PA: 0x0083d29e
+PAGE FAULT: VA 0x7003db3d → allocating frame
+VA: 0x7003db3d → PA: 0x000ddb3d
+PAGE FAULT: VA 0x70070add → allocating frame
+VA: 0x70070add → PA: 0x004b5add
+VA: 0x700aeea5 → PA: 0x00ee7ea5
+PAGE FAULT: VA 0x7001f3de → allocating frame
+VA: 0x7001f3de → PA: 0x00d4e3de
+VA: 0x7009c28b → PA: 0x003db28b
+PAGE FAULT: VA 0x7007ec3e → allocating frame
+VA: 0x7007ec3e → PA: 0x00ba2c3e
+VA: 0x700d54c4 → PA: 0x00c9e4c4
+PAGE FAULT: VA 0x70008cda → allocating frame
+VA: 0x70008cda → PA: 0x00cbccda
+PAGE FAULT: VA 0x7002c61a → allocating frame
+VA: 0x7002c61a → PA: 0x00eb461a
+PAGE FAULT: VA 0x700e8c93 → allocating frame
+VA: 0x700e8c93 → PA: 0x00d22c93
+PAGE FAULT: VA 0x700641c8 → allocating frame
+VA: 0x700641c8 → PA: 0x00d041c8
+PAGE FAULT: VA 0x700423f6 → allocating frame
+VA: 0x700423f6 → PA: 0x00b3b3f6
+VA: 0x7002ea70 → PA: 0x00e10a70
+PAGE FAULT: VA 0x700a99b0 → allocating frame
+VA: 0x700a99b0 → PA: 0x008019b0
+PAGE FAULT: VA 0x700c15f5 → allocating frame
+VA: 0x700c15f5 → PA: 0x005465f5
+PAGE FAULT: VA 0x7004fcc4 → allocating frame
+VA: 0x7004fcc4 → PA: 0x00520cc4
+PAGE FAULT: VA 0x7006cd70 → allocating frame
+VA: 0x7006cd70 → PA: 0x00154d70
+PAGE FAULT: VA 0x70085232 → allocating frame
+VA: 0x70085232 → PA: 0x00803232
+PAGE FAULT: VA 0x700353ba → allocating frame
+VA: 0x700353ba → PA: 0x0009c3ba
+PAGE FAULT: VA 0x7008bf53 → allocating frame
+VA: 0x7008bf53 → PA: 0x00eadf53
+PAGE FAULT: VA 0x7009154c → allocating frame
+VA: 0x7009154c → PA: 0x0071054c
+PAGE FAULT: VA 0x7002f529 → allocating frame
+VA: 0x7002f529 → PA: 0x005b6529
+VA: 0x70008042 → PA: 0x00cbc042
+VA: 0x700f836b → PA: 0x0021d36b
+PAGE FAULT: VA 0x700d79ff → allocating frame
+VA: 0x700d79ff → PA: 0x00ebd9ff
+PAGE FAULT: VA 0x700c66f1 → allocating frame
+VA: 0x700c66f1 → PA: 0x0000b6f1
+VA: 0x70073231 → PA: 0x003b6231
+VA: 0x700f0830 → PA: 0x006a4830
+PAGE FAULT: VA 0x70065289 → allocating frame
+VA: 0x70065289 → PA: 0x00493289
+PAGE FAULT: VA 0x700e5136 → allocating frame
+VA: 0x700e5136 → PA: 0x0048f136
+PAGE FAULT: VA 0x700ed398 → allocating frame
+VA: 0x700ed398 → PA: 0x00e8b398
+VA: 0x700990ff → PA: 0x00c140ff
+PAGE FAULT: VA 0x700ba2e7 → allocating frame
+VA: 0x700ba2e7 → PA: 0x001302e7
+PAGE FAULT: VA 0x700ebfff → allocating frame
+VA: 0x700ebfff → PA: 0x00c7bfff
+PAGE FAULT: VA 0x70053982 → allocating frame
+VA: 0x70053982 → PA: 0x00577982
+PAGE FAULT: VA 0x70016a77 → allocating frame
+VA: 0x70016a77 → PA: 0x0082da77
+PAGE FAULT: VA 0x70092089 → allocating frame
+VA: 0x70092089 → PA: 0x00e4d089
+PAGE FAULT: VA 0x700322be → allocating frame
+VA: 0x700322be → PA: 0x004a42be
+VA: 0x70085556 → PA: 0x00803556
+VA: 0x7000b940 → PA: 0x0081d940
+PAGE FAULT: VA 0x700f60f5 → allocating frame
+VA: 0x700f60f5 → PA: 0x00c780f5
+VA: 0x7005348d → PA: 0x0057748d
+PAGE FAULT: VA 0x700d8335 → allocating frame
+VA: 0x700d8335 → PA: 0x00e72335
+PAGE FAULT: VA 0x70063805 → allocating frame
+VA: 0x70063805 → PA: 0x00017805
+PAGE FAULT: VA 0x700bf505 → allocating frame
+VA: 0x700bf505 → PA: 0x00d14505
+PAGE FAULT: VA 0x70045772 → allocating frame
+VA: 0x70045772 → PA: 0x00e29772
+PAGE FAULT: VA 0x7008a294 → allocating frame
+VA: 0x7008a294 → PA: 0x00057294
+PAGE FAULT: VA 0x700d4282 → allocating frame
+VA: 0x700d4282 → PA: 0x00560282
+PAGE FAULT: VA 0x70096355 → allocating frame
+VA: 0x70096355 → PA: 0x00dd3355
+PAGE FAULT: VA 0x7005b542 → allocating frame
+VA: 0x7005b542 → PA: 0x00651542
+VA: 0x700f71af → PA: 0x007f21af
+PAGE FAULT: VA 0x70047eb5 → allocating frame
+VA: 0x70047eb5 → PA: 0x00600eb5
+VA: 0x7009b669 → PA: 0x00bcd669
+VA: 0x7008aee2 → PA: 0x00057ee2
+PAGE FAULT: VA 0x70046a7e → allocating frame
+VA: 0x70046a7e → PA: 0x0032ba7e
+VA: 0x70024139 → PA: 0x003e9139
+PAGE FAULT: VA 0x7004bd89 → allocating frame
+VA: 0x7004bd89 → PA: 0x007d6d89
+PAGE FAULT: VA 0x700cd5cc → allocating frame
+VA: 0x700cd5cc → PA: 0x00ee85cc
+PAGE FAULT: VA 0x7002a4ee → allocating frame
+VA: 0x7002a4ee → PA: 0x006974ee
+PAGE FAULT: VA 0x7001315c → allocating frame
+VA: 0x7001315c → PA: 0x0006415c
+VA: 0x7000400b → PA: 0x002aa00b
+PAGE FAULT: VA 0x700fca49 → allocating frame
+VA: 0x700fca49 → PA: 0x00c2aa49
+VA: 0x7006c640 → PA: 0x00154640
+PAGE FAULT: VA 0x700c5b1d → allocating frame
+VA: 0x700c5b1d → PA: 0x005a4b1d
+VA: 0x7006516f → PA: 0x0049316f
+VA: 0x70032df0 → PA: 0x004a4df0
+VA: 0x7004b220 → PA: 0x007d6220
+VA: 0x7000169e → PA: 0x00e2c69e
+VA: 0x700039ab → PA: 0x00b629ab
+PAGE FAULT: VA 0x700d0c21 → allocating frame
+VA: 0x700d0c21 → PA: 0x00ad9c21
+VA: 0x70032e75 → PA: 0x004a4e75
+PAGE FAULT: VA 0x700b4f49 → allocating frame
+VA: 0x700b4f49 → PA: 0x00d81f49
+PAGE FAULT: VA 0x700b61a8 → allocating frame
+VA: 0x700b61a8 → PA: 0x008861a8
+VA: 0x700baa03 → PA: 0x00130a03
+PAGE FAULT: VA 0x700ca48f → allocating frame
+VA: 0x700ca48f → PA: 0x00a8048f
+VA: 0x700c571f → PA: 0x005a471f
+VA: 0x7009b203 → PA: 0x00bcd203
+PAGE FAULT: VA 0x70012f49 → allocating frame
+VA: 0x70012f49 → PA: 0x00a7ef49
+VA: 0x700ed220 → PA: 0x00e8b220
+VA: 0x7005bc46 → PA: 0x00651c46
+VA: 0x700a6acf → PA: 0x00122acf
+PAGE FAULT: VA 0x7001da99 → allocating frame
+VA: 0x7001da99 → PA: 0x0012ea99
+PAGE FAULT: VA 0x700ea3ac → allocating frame
+VA: 0x700ea3ac → PA: 0x009333ac
+VA: 0x700dcf45 → PA: 0x00f83f45
+PAGE FAULT: VA 0x700d99c2 → allocating frame
+VA: 0x700d99c2 → PA: 0x000359c2
+PAGE FAULT: VA 0x7009f907 → allocating frame
+VA: 0x7009f907 → PA: 0x00585907
+VA: 0x700730f3 → PA: 0x003b60f3
+PAGE FAULT: VA 0x70054b5b → allocating frame
+VA: 0x70054b5b → PA: 0x00cd9b5b
+PAGE FAULT: VA 0x700186cc → allocating frame
+VA: 0x700186cc → PA: 0x008026cc
+VA: 0x70010455 → PA: 0x00a82455
+PAGE FAULT: VA 0x7005eedf → allocating frame
+VA: 0x7005eedf → PA: 0x00fefedf
+VA: 0x7004f9c8 → PA: 0x005209c8
+PAGE FAULT: VA 0x700ab392 → allocating frame
+VA: 0x700ab392 → PA: 0x00cfb392
+VA: 0x700533f3 → PA: 0x005773f3
+PAGE FAULT: VA 0x700aa79e → allocating frame
+VA: 0x700aa79e → PA: 0x0056679e
+VA: 0x700bac77 → PA: 0x00130c77
+VA: 0x700975f4 → PA: 0x00d725f4
+PAGE FAULT: VA 0x700a336f → allocating frame
+VA: 0x700a336f → PA: 0x0095936f
+VA: 0x70046542 → PA: 0x0032b542
+PAGE FAULT: VA 0x700e3205 → allocating frame
+VA: 0x700e3205 → PA: 0x00726205
+PAGE FAULT: VA 0x7008fada → allocating frame
+VA: 0x7008fada → PA: 0x00e62ada
+PAGE FAULT: VA 0x70078e31 → allocating frame
+VA: 0x70078e31 → PA: 0x00760e31
+VA: 0x70062077 → PA: 0x008a0077
+PAGE FAULT: VA 0x7001e9db → allocating frame
+VA: 0x7001e9db → PA: 0x0041e9db
+VA: 0x700f8c21 → PA: 0x0021dc21
+VA: 0x700b6973 → PA: 0x00886973
+VA: 0x700d9526 → PA: 0x00035526
+PAGE FAULT: VA 0x700c2c2c → allocating frame
+VA: 0x700c2c2c → PA: 0x00410c2c
+VA: 0x700b8c34 → PA: 0x00872c34
+VA: 0x7008fafd → PA: 0x00e62afd
+PAGE FAULT: VA 0x7003c698 → allocating frame
+VA: 0x7003c698 → PA: 0x00cfd698
+VA: 0x700c55e1 → PA: 0x005a45e1
+PAGE FAULT: VA 0x700418db → allocating frame
+VA: 0x700418db → PA: 0x003848db
+VA: 0x7007e696 → PA: 0x00ba2696
+PAGE FAULT: VA 0x7000a59d → allocating frame
+VA: 0x7000a59d → PA: 0x000d559d
+VA: 0x70085d1d → PA: 0x00803d1d
+VA: 0x700b5ee0 → PA: 0x00044ee0
+PAGE FAULT: VA 0x7006d735 → allocating frame
+VA: 0x7006d735 → PA: 0x00d8e735
+PAGE FAULT: VA 0x7001c635 → allocating frame
+VA: 0x7001c635 → PA: 0x00dbf635
+PAGE FAULT: VA 0x7000681d → allocating frame
+VA: 0x7000681d → PA: 0x0090481d
+VA: 0x70070785 → PA: 0x004b5785
+PAGE FAULT: VA 0x7001b9ec → allocating frame
+VA: 0x7001b9ec → PA: 0x0076a9ec
+VA: 0x70033a3d → PA: 0x008e4a3d
+VA: 0x700080bb → PA: 0x00cbc0bb
+VA: 0x700e550c → PA: 0x0048f50c
+PAGE FAULT: VA 0x700a2ebc → allocating frame
+VA: 0x700a2ebc → PA: 0x00e87ebc
+PAGE FAULT: VA 0x70079b1d → allocating frame
+VA: 0x70079b1d → PA: 0x0083bb1d
+PAGE FAULT: VA 0x7005079a → allocating frame
+VA: 0x7005079a → PA: 0x0010379a
+VA: 0x7009032d → PA: 0x0007032d
+PAGE FAULT: VA 0x7008231b → allocating frame
+VA: 0x7008231b → PA: 0x0093031b
+PAGE FAULT: VA 0x700b20d5 → allocating frame
+VA: 0x700b20d5 → PA: 0x0084e0d5
+VA: 0x700e8564 → PA: 0x00d22564
+VA: 0x70023ab3 → PA: 0x00d91ab3
+PAGE FAULT: VA 0x7003fd19 → allocating frame
+VA: 0x7003fd19 → PA: 0x00633d19
+PAGE FAULT: VA 0x7009abb1 → allocating frame
+VA: 0x7009abb1 → PA: 0x00e12bb1
+PAGE FAULT: VA 0x700690ed → allocating frame
+VA: 0x700690ed → PA: 0x00e110ed
+VA: 0x7008a330 → PA: 0x00057330
+VA: 0x700c16bc → PA: 0x005466bc
+VA: 0x70033fbd → PA: 0x008e4fbd
+PAGE FAULT: VA 0x7003a928 → allocating frame
+VA: 0x7003a928 → PA: 0x000fd928
+VA: 0x700f15ed → PA: 0x006b85ed
+VA: 0x70013b4f → PA: 0x00064b4f
+VA: 0x700994f3 → PA: 0x00c144f3
+VA: 0x7004a2d2 → PA: 0x008f02d2
+PAGE FAULT: VA 0x700b1dd6 → allocating frame
+VA: 0x700b1dd6 → PA: 0x00e94dd6
+PAGE FAULT: VA 0x7002945c → allocating frame
+VA: 0x7002945c → PA: 0x0042545c
+PAGE FAULT: VA 0x700e1665 → allocating frame
+VA: 0x700e1665 → PA: 0x00a3d665
+PAGE FAULT: VA 0x700ee00a → allocating frame
+VA: 0x700ee00a → PA: 0x00abf00a
+VA: 0x7009fd5a → PA: 0x00585d5a
+VA: 0x700cee0f → PA: 0x00068e0f
+VA: 0x7004baea → PA: 0x007d6aea
+VA: 0x700a226b → PA: 0x00e8726b
+VA: 0x7001b01a → PA: 0x0076a01a
+PAGE FAULT: VA 0x700df180 → allocating frame
+VA: 0x700df180 → PA: 0x00304180
+VA: 0x70074df7 → PA: 0x003b7df7
+VA: 0x700cdbd7 → PA: 0x00ee8bd7
+PAGE FAULT: VA 0x70037ebb → allocating frame
+VA: 0x70037ebb → PA: 0x0063cebb
+VA: 0x7002fc30 → PA: 0x005b6c30
+PAGE FAULT: VA 0x7006aa06 → allocating frame
+VA: 0x7006aa06 → PA: 0x0045aa06
+PAGE FAULT: VA 0x700e47eb → allocating frame
+VA: 0x700e47eb → PA: 0x004cc7eb
+PAGE FAULT: VA 0x700e21ea → allocating frame
+VA: 0x700e21ea → PA: 0x00bfc1ea
+VA: 0x7008a125 → PA: 0x00057125
+VA: 0x70053084 → PA: 0x00577084
+VA: 0x700ceb46 → PA: 0x00068b46
+VA: 0x7001f412 → PA: 0x00d4e412
+VA: 0x700e5663 → PA: 0x0048f663
+VA: 0x7005b365 → PA: 0x00651365
+PAGE FAULT: VA 0x7005168a → allocating frame
+VA: 0x7005168a → PA: 0x00b4368a
+VA: 0x700e825e → PA: 0x00d2225e
+VA: 0x7001c2c5 → PA: 0x00dbf2c5
+VA: 0x70045aa7 → PA: 0x00e29aa7
+VA: 0x7003a59f → PA: 0x000fd59f
+PAGE FAULT: VA 0x700a5cf0 → allocating frame
+VA: 0x700a5cf0 → PA: 0x0084bcf0
+VA: 0x7006d56e → PA: 0x00d8e56e
+VA: 0x70000221 → PA: 0x00acc221
+PAGE FAULT: VA 0x700d1696 → allocating frame
+VA: 0x700d1696 → PA: 0x006ef696
+PAGE FAULT: VA 0x7005a41f → allocating frame
+VA: 0x7005a41f → PA: 0x0073041f
+VA: 0x700dc58d → PA: 0x00f8358d
+PAGE FAULT: VA 0x7004e062 → allocating frame
+VA: 0x7004e062 → PA: 0x005bd062
+VA: 0x70001c79 → PA: 0x00e2cc79
+VA: 0x7002a26e → PA: 0x0069726e
+VA: 0x70082c05 → PA: 0x00930c05
+PAGE FAULT: VA 0x70088ba1 → allocating frame
+VA: 0x70088ba1 → PA: 0x00d0dba1
+VA: 0x7006adb7 → PA: 0x0045adb7
+PAGE FAULT: VA 0x7007c1dd → allocating frame
+VA: 0x7007c1dd → PA: 0x008a31dd
+PAGE FAULT: VA 0x70038dc0 → allocating frame
+VA: 0x70038dc0 → PA: 0x00cd2dc0
+VA: 0x700b1437 → PA: 0x00e94437
+VA: 0x7001eaf7 → PA: 0x0041eaf7
+PAGE FAULT: VA 0x70044f83 → allocating frame
+VA: 0x70044f83 → PA: 0x00f3ff83
+PAGE FAULT: VA 0x700566df → allocating frame
+VA: 0x700566df → PA: 0x005ce6df
+PAGE FAULT: VA 0x7003e7f0 → allocating frame
+VA: 0x7003e7f0 → PA: 0x003447f0
+VA: 0x700f1628 → PA: 0x006b8628
+VA: 0x7002b151 → PA: 0x00b25151
+PAGE FAULT: VA 0x70052bd6 → allocating frame
+VA: 0x70052bd6 → PA: 0x00a45bd6
+VA: 0x7003800e → PA: 0x00cd200e
+PAGE FAULT: VA 0x70084cf7 → allocating frame
+VA: 0x70084cf7 → PA: 0x00145cf7
+PAGE FAULT: VA 0x7008edfc → allocating frame
+VA: 0x7008edfc → PA: 0x00b5bdfc
+PAGE FAULT: VA 0x700b3f90 → allocating frame
+VA: 0x700b3f90 → PA: 0x006f2f90
+PAGE FAULT: VA 0x7006761c → allocating frame
+VA: 0x7006761c → PA: 0x00ed261c
+VA: 0x7005d16d → PA: 0x00b1b16d
+VA: 0x700109cc → PA: 0x00a829cc
+VA: 0x700f8c6b → PA: 0x0021dc6b
+VA: 0x70041009 → PA: 0x00384009
+VA: 0x700f662f → PA: 0x00c7862f
+VA: 0x7003f334 → PA: 0x00633334
+PAGE FAULT: VA 0x7004074c → allocating frame
+VA: 0x7004074c → PA: 0x00dfc74c
+VA: 0x700b240f → PA: 0x0084e40f
+PAGE FAULT: VA 0x7007f4ba → allocating frame
+VA: 0x7007f4ba → PA: 0x001724ba
+VA: 0x700b6575 → PA: 0x00886575
+VA: 0x7004d065 → PA: 0x00abc065
+PAGE FAULT: VA 0x70025e90 → allocating frame
+VA: 0x70025e90 → PA: 0x00a63e90
+PAGE FAULT: VA 0x70048eb4 → allocating frame
+VA: 0x70048eb4 → PA: 0x00d93eb4
+PAGE FAULT: VA 0x700ff6be → allocating frame
+VA: 0x700ff6be → PA: 0x00dd66be
+PAGE FAULT: VA 0x70009716 → allocating frame
+VA: 0x70009716 → PA: 0x00e8d716
+VA: 0x700444bc → PA: 0x00f3f4bc
+VA: 0x7009c0c6 → PA: 0x003db0c6
+PAGE FAULT: VA 0x700fa037 → allocating frame
+VA: 0x700fa037 → PA: 0x00b4d037
+PAGE FAULT: VA 0x70080af9 → allocating frame
+VA: 0x70080af9 → PA: 0x005adaf9
+VA: 0x7006939b → PA: 0x00e1139b
+PAGE FAULT: VA 0x7000d2db → allocating frame
+VA: 0x7000d2db → PA: 0x0073e2db
+VA: 0x70008760 → PA: 0x00cbc760
+VA: 0x70047555 → PA: 0x00600555
+PAGE FAULT: VA 0x70058569 → allocating frame
+VA: 0x70058569 → PA: 0x00813569
+VA: 0x700e8841 → PA: 0x00d22841
+VA: 0x700a264d → PA: 0x00e8764d
+VA: 0x7003d53e → PA: 0x000dd53e
+VA: 0x700ae42b → PA: 0x00ee742b
+VA: 0x7002517d → PA: 0x00a6317d
+PAGE FAULT: VA 0x70087eb5 → allocating frame
+VA: 0x70087eb5 → PA: 0x0022feb5
+PAGE FAULT: VA 0x7007d4cc → allocating frame
+VA: 0x7007d4cc → PA: 0x009684cc
+VA: 0x70072a1e → PA: 0x00a2ba1e
+VA: 0x700fc539 → PA: 0x00c2a539
+PAGE FAULT: VA 0x7008d8a6 → allocating frame
+VA: 0x7008d8a6 → PA: 0x0006b8a6
+VA: 0x7003df75 → PA: 0x000ddf75
+VA: 0x70097baf → PA: 0x00d72baf
+PAGE FAULT: VA 0x700ac111 → allocating frame
+VA: 0x700ac111 → PA: 0x0062f111
+PAGE FAULT: VA 0x70014b2c → allocating frame
+VA: 0x70014b2c → PA: 0x00ba0b2c
+VA: 0x700c2f98 → PA: 0x00410f98
+VA: 0x7005ea1a → PA: 0x00fefa1a
+VA: 0x7003cd5d → PA: 0x00cfdd5d
+VA: 0x7003dfe3 → PA: 0x000ddfe3
+VA: 0x700ba6c6 → PA: 0x001306c6
+VA: 0x700cd9a9 → PA: 0x00ee89a9
+VA: 0x7005e270 → PA: 0x00fef270
+VA: 0x70078659 → PA: 0x00760659
+PAGE FAULT: VA 0x700a1dec → allocating frame
+VA: 0x700a1dec → PA: 0x00ed5dec
+VA: 0x700fbc19 → PA: 0x00ff2c19
+VA: 0x700a22f0 → PA: 0x00e872f0
+VA: 0x70066195 → PA: 0x00fea195
+PAGE FAULT: VA 0x70089288 → allocating frame
+VA: 0x70089288 → PA: 0x0036c288
+VA: 0x700d101a → PA: 0x006ef01a
+VA: 0x700171d3 → PA: 0x0080b1d3
+PAGE FAULT: VA 0x700cc605 → allocating frame
+VA: 0x700cc605 → PA: 0x00fa1605
+VA: 0x700d5d66 → PA: 0x00c9ed66
+PAGE FAULT: VA 0x70026956 → allocating frame
+VA: 0x70026956 → PA: 0x00212956
+VA: 0x700521ea → PA: 0x00a451ea
+VA: 0x70082195 → PA: 0x00930195
+VA: 0x7002fbfa → PA: 0x005b6bfa
+VA: 0x700b220c → PA: 0x0084e20c
+VA: 0x7000a703 → PA: 0x000d5703
+PAGE FAULT: VA 0x700dbbd6 → allocating frame
+VA: 0x700dbbd6 → PA: 0x005febd6
+VA: 0x7009744c → PA: 0x00d7244c
+VA: 0x70053720 → PA: 0x00577720
+PAGE FAULT: VA 0x700ad74d → allocating frame
+VA: 0x700ad74d → PA: 0x00d3974d
+VA: 0x7003861b → PA: 0x00cd261b
+VA: 0x700043f1 → PA: 0x002aa3f1
+VA: 0x700b60de → PA: 0x008860de
+VA: 0x70083188 → PA: 0x001b7188
+PAGE FAULT: VA 0x700cf3b7 → allocating frame
+VA: 0x700cf3b7 → PA: 0x00c113b7
+PAGE FAULT: VA 0x70039fba → allocating frame
+VA: 0x70039fba → PA: 0x00990fba
+PAGE FAULT: VA 0x70059422 → allocating frame
+VA: 0x70059422 → PA: 0x007c7422
+VA: 0x700a52a0 → PA: 0x0084b2a0
+VA: 0x700189f0 → PA: 0x008029f0
+VA: 0x7002ca34 → PA: 0x00eb4a34
+VA: 0x700f0c62 → PA: 0x006a4c62
+PAGE FAULT: VA 0x700b0e14 → allocating frame
+VA: 0x700b0e14 → PA: 0x00c23e14
+VA: 0x70065c74 → PA: 0x00493c74
+VA: 0x70063011 → PA: 0x00017011
+VA: 0x700848b5 → PA: 0x001458b5
+PAGE FAULT: VA 0x700efcd8 → allocating frame
+VA: 0x700efcd8 → PA: 0x00134cd8
+PAGE FAULT: VA 0x700d6742 → allocating frame
+VA: 0x700d6742 → PA: 0x004c7742
+VA: 0x70023349 → PA: 0x00d91349
+VA: 0x700acfa0 → PA: 0x0062ffa0
+PAGE FAULT: VA 0x70057501 → allocating frame
+VA: 0x70057501 → PA: 0x0079b501
+PAGE FAULT: VA 0x700bc371 → allocating frame
+VA: 0x700bc371 → PA: 0x0004f371
+VA: 0x7001d0c9 → PA: 0x0012e0c9
+VA: 0x7003585b → PA: 0x0009c85b
+PAGE FAULT: VA 0x700ecb8b → allocating frame
+VA: 0x700ecb8b → PA: 0x00006b8b
+VA: 0x7008a9c5 → PA: 0x000579c5
+PAGE FAULT: VA 0x700e0994 → allocating frame
+VA: 0x700e0994 → PA: 0x0076d994
+VA: 0x700b21ee → PA: 0x0084e1ee
+VA: 0x70042087 → PA: 0x00b3b087
+VA: 0x7003a824 → PA: 0x000fd824
+PAGE FAULT: VA 0x700a8f4b → allocating frame
+VA: 0x700a8f4b → PA: 0x00a83f4b
+VA: 0x7002cc9d → PA: 0x00eb4c9d
+VA: 0x700d1357 → PA: 0x006ef357
+VA: 0x700fb6f6 → PA: 0x00ff26f6
+VA: 0x7008e21a → PA: 0x00b5b21a
+VA: 0x70084423 → PA: 0x00145423
+VA: 0x70087972 → PA: 0x0022f972
+VA: 0x70042c5b → PA: 0x00b3bc5b
+VA: 0x7003dea0 → PA: 0x000ddea0
+VA: 0x700ff0a7 → PA: 0x00dd60a7
+VA: 0x70017d59 → PA: 0x0080bd59
+VA: 0x700f725b → PA: 0x007f225b
+VA: 0x700e5afe → PA: 0x0048fafe
+VA: 0x7008eec5 → PA: 0x00b5bec5
+PAGE FAULT: VA 0x700e681c → allocating frame
+VA: 0x700e681c → PA: 0x00a7281c
+VA: 0x700e1f47 → PA: 0x00a3df47
+VA: 0x700a212e → PA: 0x00e8712e
+PAGE FAULT: VA 0x700304f1 → allocating frame
+VA: 0x700304f1 → PA: 0x0078d4f1
+VA: 0x70056caa → PA: 0x005cecaa
+VA: 0x70047641 → PA: 0x00600641
+VA: 0x7005965c → PA: 0x007c765c
+VA: 0x700b34aa → PA: 0x006f24aa
+PAGE FAULT: VA 0x700b9d83 → allocating frame
+VA: 0x700b9d83 → PA: 0x009b1d83
+VA: 0x700d8bec → PA: 0x00e72bec
+VA: 0x700e5a90 → PA: 0x0048fa90
+VA: 0x700db381 → PA: 0x005fe381
+VA: 0x700e3181 → PA: 0x00726181
+VA: 0x700678dd → PA: 0x00ed28dd
+VA: 0x700c7a5e → PA: 0x00173a5e
+VA: 0x700e344e → PA: 0x0072644e
+PAGE FAULT: VA 0x700a45c2 → allocating frame
+VA: 0x700a45c2 → PA: 0x00a575c2
+VA: 0x700d9d67 → PA: 0x00035d67
+PAGE FAULT: VA 0x700158a3 → allocating frame
+VA: 0x700158a3 → PA: 0x005b58a3
+VA: 0x700ef85c → PA: 0x0013485c
+VA: 0x70029607 → PA: 0x00425607
+VA: 0x700c90c1 → PA: 0x00eae0c1
+VA: 0x700e607a → PA: 0x00a7207a
+VA: 0x700ab42d → PA: 0x00cfb42d
+VA: 0x7009b3ee → PA: 0x00bcd3ee
+PAGE FAULT: VA 0x70094a7e → allocating frame
+VA: 0x70094a7e → PA: 0x0023ba7e
+PAGE FAULT: VA 0x700025ab → allocating frame
+VA: 0x700025ab → PA: 0x00dd45ab
+VA: 0x7005f4de → PA: 0x007ba4de
+VA: 0x70019fa0 → PA: 0x002edfa0
+VA: 0x700f0ac9 → PA: 0x006a4ac9
+VA: 0x700a9db4 → PA: 0x00801db4
+VA: 0x700f9420 → PA: 0x009a7420
+VA: 0x700014bb → PA: 0x00e2c4bb
+VA: 0x70048af0 → PA: 0x00d93af0
+VA: 0x700292ab → PA: 0x004252ab
+VA: 0x7004e2c5 → PA: 0x005bd2c5
+PAGE FAULT: VA 0x7008c79d → allocating frame
+VA: 0x7008c79d → PA: 0x00f1879d
+VA: 0x7007c512 → PA: 0x008a3512
+VA: 0x700b1200 → PA: 0x00e94200
+VA: 0x70072cbe → PA: 0x00a2bcbe
+VA: 0x700a6e6e → PA: 0x00122e6e
+VA: 0x700fe94c → PA: 0x00d1394c
+VA: 0x7003969b → PA: 0x0099069b
+PAGE FAULT: VA 0x7002d096 → allocating frame
+VA: 0x7002d096 → PA: 0x00a12096
+VA: 0x700b6516 → PA: 0x00886516
+VA: 0x70004a09 → PA: 0x002aaa09
+VA: 0x7003cbc5 → PA: 0x00cfdbc5
+VA: 0x7007e6fd → PA: 0x00ba26fd
+VA: 0x700534d6 → PA: 0x005774d6
+VA: 0x7002dc75 → PA: 0x00a12c75
+VA: 0x700bf1a0 → PA: 0x00d141a0
+VA: 0x7005dd0e → PA: 0x00b1bd0e
+VA: 0x700a64e5 → PA: 0x001224e5
+PAGE FAULT: VA 0x700be81f → allocating frame
+VA: 0x700be81f → PA: 0x00b8e81f
+VA: 0x700d966b → PA: 0x0003566b
+VA: 0x700b88f8 → PA: 0x008728f8
+VA: 0x700a8595 → PA: 0x00a83595
+VA: 0x7004edd1 → PA: 0x005bddd1
+VA: 0x700917ca → PA: 0x007107ca
+VA: 0x7008ae3e → PA: 0x00057e3e
+VA: 0x70017fb1 → PA: 0x0080bfb1
+VA: 0x7008241a → PA: 0x0093041a
+VA: 0x7005e229 → PA: 0x00fef229
+VA: 0x700a2e6b → PA: 0x00e87e6b
+PAGE FAULT: VA 0x70043e44 → allocating frame
+VA: 0x70043e44 → PA: 0x006ace44
+VA: 0x700401e4 → PA: 0x00dfc1e4
+VA: 0x7003e761 → PA: 0x00344761
+VA: 0x7009701c → PA: 0x00d7201c
+VA: 0x700f9173 → PA: 0x009a7173
+VA: 0x700fa98b → PA: 0x00b4d98b
+VA: 0x70064a20 → PA: 0x00d04a20
+VA: 0x7007c9b2 → PA: 0x008a39b2
+VA: 0x700e45d2 → PA: 0x004cc5d2
+PAGE FAULT: VA 0x700e7f61 → allocating frame
+VA: 0x700e7f61 → PA: 0x00232f61
+VA: 0x700a1924 → PA: 0x00ed5924
+PAGE FAULT: VA 0x7006f347 → allocating frame
+VA: 0x7006f347 → PA: 0x00e28347
+VA: 0x700cb78c → PA: 0x00d0778c
+VA: 0x700599eb → PA: 0x007c79eb
+VA: 0x70080acd → PA: 0x005adacd
+VA: 0x700a5257 → PA: 0x0084b257
+PAGE FAULT: VA 0x70093aff → allocating frame
+VA: 0x70093aff → PA: 0x00c21aff
+VA: 0x700ab3e9 → PA: 0x00cfb3e9
+VA: 0x7007e15a → PA: 0x00ba215a
+VA: 0x700dd3a1 → PA: 0x0010d3a1
+PAGE FAULT: VA 0x70031fb7 → allocating frame
+VA: 0x70031fb7 → PA: 0x009defb7
+VA: 0x7003aed6 → PA: 0x000fded6
+VA: 0x700b8f29 → PA: 0x00872f29
+VA: 0x7007fcb2 → PA: 0x00172cb2
+VA: 0x70047e0b → PA: 0x00600e0b
+VA: 0x700926ed → PA: 0x00e4d6ed
+VA: 0x70006399 → PA: 0x00904399
+PAGE FAULT: VA 0x700c4bff → allocating frame
+VA: 0x700c4bff → PA: 0x00d17bff
+VA: 0x700a53da → PA: 0x0084b3da
+VA: 0x7000b299 → PA: 0x0081d299
+VA: 0x7002d572 → PA: 0x00a12572
+VA: 0x700fe9ad → PA: 0x00d139ad
+VA: 0x700f0c1e → PA: 0x006a4c1e
+VA: 0x700784e4 → PA: 0x007604e4
+PAGE FAULT: VA 0x700f434a → allocating frame
+VA: 0x700f434a → PA: 0x0045034a
+VA: 0x70047914 → PA: 0x00600914
+VA: 0x700ea348 → PA: 0x00933348
+VA: 0x700e22ca → PA: 0x00bfc2ca
+VA: 0x7005ec2b → PA: 0x00fefc2b
+VA: 0x700bf6a7 → PA: 0x00d146a7
+VA: 0x70003f4f → PA: 0x00b62f4f
+VA: 0x700f3fc8 → PA: 0x00c36fc8
+VA: 0x700eda64 → PA: 0x00e8ba64
+VA: 0x70054ac0 → PA: 0x00cd9ac0
+VA: 0x7006d9d7 → PA: 0x00d8e9d7
+VA: 0x7008d820 → PA: 0x0006b820
+VA: 0x700f776b → PA: 0x007f276b
+VA: 0x7009281c → PA: 0x00e4d81c
+VA: 0x700f6afc → PA: 0x00c78afc
+VA: 0x700faf70 → PA: 0x00b4df70
+PAGE FAULT: VA 0x700da5ed → allocating frame
+VA: 0x700da5ed → PA: 0x00e955ed
+VA: 0x7001349e → PA: 0x0006449e
+VA: 0x7004b610 → PA: 0x007d6610
+VA: 0x7004e422 → PA: 0x005bd422
+VA: 0x7006295c → PA: 0x008a095c
+VA: 0x70030df8 → PA: 0x0078ddf8
+VA: 0x700d9e41 → PA: 0x00035e41
+VA: 0x70044bac → PA: 0x00f3fbac
+VA: 0x7005121c → PA: 0x00b4321c
+VA: 0x7007c3b4 → PA: 0x008a33b4
+VA: 0x7002b63e → PA: 0x00b2563e
+VA: 0x7005f686 → PA: 0x007ba686
+VA: 0x7008e8a8 → PA: 0x00b5b8a8
+VA: 0x700650a7 → PA: 0x004930a7
+VA: 0x700efa7d → PA: 0x00134a7d
+VA: 0x700d81e5 → PA: 0x00e721e5
+VA: 0x700b22f0 → PA: 0x0084e2f0
+VA: 0x700ee159 → PA: 0x00abf159
+VA: 0x70091ef8 → PA: 0x00710ef8
+VA: 0x7001206c → PA: 0x00a7e06c
+VA: 0x70018e08 → PA: 0x00802e08
+VA: 0x700357bb → PA: 0x0009c7bb
+PAGE FAULT: VA 0x7009d711 → allocating frame
+VA: 0x7009d711 → PA: 0x0068c711
+VA: 0x700abd00 → PA: 0x00cfbd00
+PAGE FAULT: VA 0x700fd742 → allocating frame
+VA: 0x700fd742 → PA: 0x00189742
+VA: 0x7005bd04 → PA: 0x00651d04
+VA: 0x70023dc8 → PA: 0x00d91dc8
+VA: 0x7004110d → PA: 0x0038410d
+VA: 0x70084b14 → PA: 0x00145b14
+VA: 0x7004b982 → PA: 0x007d6982
+VA: 0x700e09b8 → PA: 0x0076d9b8
+VA: 0x7005292a → PA: 0x00a4592a
+PAGE FAULT: VA 0x700bda30 → allocating frame
+VA: 0x700bda30 → PA: 0x00b53a30
+VA: 0x700d9426 → PA: 0x00035426
+VA: 0x700b26f9 → PA: 0x0084e6f9
+PAGE FAULT: VA 0x70022f99 → allocating frame
+VA: 0x70022f99 → PA: 0x00505f99
+VA: 0x700b3d5f → PA: 0x006f2d5f
+VA: 0x700b57b3 → PA: 0x000447b3
+PAGE FAULT: VA 0x7005c079 → allocating frame
+VA: 0x7005c079 → PA: 0x00898079
+VA: 0x7008d859 → PA: 0x0006b859
+VA: 0x7004b28d → PA: 0x007d628d
+VA: 0x7004be81 → PA: 0x007d6e81
+VA: 0x700cf324 → PA: 0x00c11324
+PAGE FAULT: VA 0x7006b76c → allocating frame
+VA: 0x7006b76c → PA: 0x00eaa76c
+VA: 0x700cf639 → PA: 0x00c11639
+VA: 0x7004196c → PA: 0x0038496c
+VA: 0x700ddf87 → PA: 0x0010df87
+VA: 0x7009c8c2 → PA: 0x003db8c2
+PAGE FAULT: VA 0x700e9ca2 → allocating frame
+VA: 0x700e9ca2 → PA: 0x001e3ca2
+VA: 0x70014e35 → PA: 0x00ba0e35
+VA: 0x70082e75 → PA: 0x00930e75
+VA: 0x7000153c → PA: 0x00e2c53c
+VA: 0x70080635 → PA: 0x005ad635
+PAGE FAULT: VA 0x700a0bdb → allocating frame
+VA: 0x700a0bdb → PA: 0x007aabdb
+VA: 0x700cc5d1 → PA: 0x00fa15d1
+VA: 0x70031bbf → PA: 0x009debbf
+VA: 0x700a6640 → PA: 0x00122640
+VA: 0x70012292 → PA: 0x00a7e292
+VA: 0x700b3b41 → PA: 0x006f2b41
+VA: 0x70065939 → PA: 0x00493939
+VA: 0x700cbb91 → PA: 0x00d07b91
+PAGE FAULT: VA 0x7000cff2 → allocating frame
+VA: 0x7000cff2 → PA: 0x008f3ff2
+VA: 0x700e3d76 → PA: 0x00726d76
+VA: 0x700e2f95 → PA: 0x00bfcf95
+VA: 0x7005686d → PA: 0x005ce86d
+PAGE FAULT: VA 0x7000711e → allocating frame
+VA: 0x7000711e → PA: 0x0054011e
+PAGE FAULT: VA 0x70060263 → allocating frame
+VA: 0x70060263 → PA: 0x00287263
+VA: 0x70094307 → PA: 0x0023b307
+VA: 0x700180f3 → PA: 0x008020f3
+VA: 0x700703fd → PA: 0x004b53fd
+VA: 0x700940a2 → PA: 0x0023b0a2
+VA: 0x700ac09e → PA: 0x0062f09e
+VA: 0x70009338 → PA: 0x00e8d338
+VA: 0x7005401d → PA: 0x00cd901d
+VA: 0x70077316 → PA: 0x00e97316
+VA: 0x70027b0c → PA: 0x007feb0c
+VA: 0x7008aeac → PA: 0x00057eac
+VA: 0x700fb59e → PA: 0x00ff259e
+PAGE FAULT: VA 0x700495ac → allocating frame
+VA: 0x700495ac → PA: 0x0046b5ac
+VA: 0x700d6c45 → PA: 0x004c7c45
+VA: 0x7009740d → PA: 0x00d7240d
+VA: 0x700dc437 → PA: 0x00f83437
+VA: 0x70007ced → PA: 0x00540ced
+VA: 0x70040107 → PA: 0x00dfc107
+VA: 0x700098fa → PA: 0x00e8d8fa
+VA: 0x70009f11 → PA: 0x00e8df11
+PAGE FAULT: VA 0x700d295f → allocating frame
+VA: 0x700d295f → PA: 0x0022795f
+VA: 0x7004da2c → PA: 0x00abca2c
+VA: 0x7005c357 → PA: 0x00898357
+VA: 0x700897e3 → PA: 0x0036c7e3
+PAGE FAULT: VA 0x70020870 → allocating frame
+VA: 0x70020870 → PA: 0x00a90870
+VA: 0x700539f6 → PA: 0x005779f6
+VA: 0x70085b1b → PA: 0x00803b1b
+PAGE FAULT: VA 0x700d3ef3 → allocating frame
+VA: 0x700d3ef3 → PA: 0x001c2ef3
+VA: 0x700c51e4 → PA: 0x005a41e4
+VA: 0x7004583d → PA: 0x00e2983d
+VA: 0x70037400 → PA: 0x0063c400
+VA: 0x700f71ab → PA: 0x007f21ab
+VA: 0x7009f75c → PA: 0x0058575c
+VA: 0x700750f5 → PA: 0x002da0f5
+VA: 0x70015d95 → PA: 0x005b5d95
+VA: 0x700d78ed → PA: 0x00ebd8ed
+VA: 0x7000d3b0 → PA: 0x0073e3b0
+VA: 0x70031c2e → PA: 0x009dec2e
+VA: 0x7008806d → PA: 0x00d0d06d
+VA: 0x700694e7 → PA: 0x00e114e7
+VA: 0x7008a671 → PA: 0x00057671
+VA: 0x700b3133 → PA: 0x006f2133
+VA: 0x700a32e9 → PA: 0x009592e9
+VA: 0x700236b1 → PA: 0x00d916b1
+VA: 0x700b9e11 → PA: 0x009b1e11
+PAGE FAULT: VA 0x70021fb9 → allocating frame
+VA: 0x70021fb9 → PA: 0x007e8fb9
+VA: 0x700f9d17 → PA: 0x009a7d17
+VA: 0x700f8339 → PA: 0x0021d339
+VA: 0x700842c4 → PA: 0x001452c4
+VA: 0x700b6efb → PA: 0x00886efb
+VA: 0x70052ad4 → PA: 0x00a45ad4
+VA: 0x7000a836 → PA: 0x000d5836
+VA: 0x700cb915 → PA: 0x00d07915
+VA: 0x70066192 → PA: 0x00fea192
+VA: 0x70045554 → PA: 0x00e29554
+VA: 0x7006efb3 → PA: 0x00472fb3
+VA: 0x70070606 → PA: 0x004b5606
+VA: 0x700be799 → PA: 0x00b8e799
+VA: 0x7001415b → PA: 0x00ba015b
+VA: 0x70040386 → PA: 0x00dfc386
+VA: 0x700067d6 → PA: 0x009047d6
+VA: 0x7002f307 → PA: 0x005b6307
+VA: 0x700f6702 → PA: 0x00c78702
+VA: 0x70014b41 → PA: 0x00ba0b41
+VA: 0x700d602c → PA: 0x004c702c
+VA: 0x7006da60 → PA: 0x00d8ea60
+VA: 0x700b22b5 → PA: 0x0084e2b5
+VA: 0x700b0418 → PA: 0x00c23418
+PAGE FAULT: VA 0x70068b12 → allocating frame
+VA: 0x70068b12 → PA: 0x00fa5b12
+VA: 0x7000ee5c → PA: 0x00407e5c
+VA: 0x7002c5d0 → PA: 0x00eb45d0
+VA: 0x700ea4b7 → PA: 0x009334b7
+PAGE FAULT: VA 0x700280c4 → allocating frame
+VA: 0x700280c4 → PA: 0x00f570c4
+PAGE FAULT: VA 0x700713df → allocating frame
+VA: 0x700713df → PA: 0x00ba83df
+VA: 0x700400fe → PA: 0x00dfc0fe
+VA: 0x7003d62b → PA: 0x000dd62b
+VA: 0x7008c9a1 → PA: 0x00f189a1
+VA: 0x70018081 → PA: 0x00802081
+VA: 0x700b6efc → PA: 0x00886efc
+VA: 0x7002ed04 → PA: 0x00e10d04
+VA: 0x700a902b → PA: 0x0080102b
+VA: 0x700ef42d → PA: 0x0013442d
+VA: 0x70047a9b → PA: 0x00600a9b
+VA: 0x700a365b → PA: 0x0095965b
+VA: 0x700f4720 → PA: 0x00450720
+VA: 0x70084463 → PA: 0x00145463
+VA: 0x700bce6c → PA: 0x0004fe6c
+VA: 0x700a8387 → PA: 0x00a83387
+VA: 0x7008dea2 → PA: 0x0006bea2
+VA: 0x7006f884 → PA: 0x00e28884
+VA: 0x7009c99b → PA: 0x003db99b
+VA: 0x700bae3d → PA: 0x00130e3d
+VA: 0x7006b6ae → PA: 0x00eaa6ae
+VA: 0x7000c371 → PA: 0x008f3371
+VA: 0x7003f6b4 → PA: 0x006336b4
+VA: 0x70090e7d → PA: 0x00070e7d
+VA: 0x7005b210 → PA: 0x00651210
+VA: 0x700289d0 → PA: 0x00f579d0
+VA: 0x700c2023 → PA: 0x00410023
+VA: 0x7001ec31 → PA: 0x0041ec31
+VA: 0x70003af4 → PA: 0x00b62af4
+VA: 0x70057856 → PA: 0x0079b856
+VA: 0x7001db6e → PA: 0x0012eb6e
+VA: 0x70017802 → PA: 0x0080b802
+VA: 0x7000bc6d → PA: 0x0081dc6d
+VA: 0x700181aa → PA: 0x008021aa
+VA: 0x7000a6d3 → PA: 0x000d56d3
+VA: 0x7004fb8c → PA: 0x00520b8c
+VA: 0x700daff7 → PA: 0x00e95ff7
+VA: 0x700fac13 → PA: 0x00b4dc13
+VA: 0x700b422e → PA: 0x00d8122e
+VA: 0x7002ce27 → PA: 0x00eb4e27
+VA: 0x70079637 → PA: 0x0083b637
+VA: 0x7000464a → PA: 0x002aa64a
+VA: 0x700190ba → PA: 0x002ed0ba
+PAGE FAULT: VA 0x700c36bd → allocating frame
+VA: 0x700c36bd → PA: 0x000876bd
+VA: 0x7007dda8 → PA: 0x00968da8
+VA: 0x700ce91d → PA: 0x0006891d
+VA: 0x70079357 → PA: 0x0083b357
+VA: 0x70058a76 → PA: 0x00813a76
+VA: 0x7002c56f → PA: 0x00eb456f
+PAGE FAULT: VA 0x70076f4d → allocating frame
+VA: 0x70076f4d → PA: 0x0016df4d
+VA: 0x7006f10e → PA: 0x00e2810e
+VA: 0x700a6579 → PA: 0x00122579
+VA: 0x70066046 → PA: 0x00fea046
+VA: 0x7000c4d9 → PA: 0x008f34d9
+VA: 0x7009da85 → PA: 0x0068ca85
+VA: 0x700f2fb3 → PA: 0x00d33fb3
+VA: 0x700a2957 → PA: 0x00e87957
+VA: 0x700e2fd7 → PA: 0x00bfcfd7
+VA: 0x7000b990 → PA: 0x0081d990
+VA: 0x70042c9e → PA: 0x00b3bc9e
+VA: 0x7005fe69 → PA: 0x007bae69
+VA: 0x70003eaf → PA: 0x00b62eaf
+VA: 0x700a0385 → PA: 0x007aa385
+VA: 0x700eef5a → PA: 0x00abff5a
+PAGE FAULT: VA 0x80cd89b9 → allocating frame
+VA: 0x80cd89b9 → PA: 0x00c429b9
+PAGE FAULT: VA 0x8044265f → allocating frame
+VA: 0x8044265f → PA: 0x0004165f
+PAGE FAULT: VA 0xdb42eb00 → allocating frame
+VA: 0xdb42eb00 → PA: 0x00285b00
+PAGE FAULT: VA 0x8a14a3f7 → allocating frame
+VA: 0x8a14a3f7 → PA: 0x000663f7
+PAGE FAULT: VA 0xa8a02544 → allocating frame
+VA: 0xa8a02544 → PA: 0x00e5e544
+PAGE FAULT: VA 0xaf183fec → allocating frame
+VA: 0xaf183fec → PA: 0x00a86fec
+PAGE FAULT: VA 0x29b61203 → allocating frame
+VA: 0x29b61203 → PA: 0x005b4203
+PAGE FAULT: VA 0x9da86c0f → allocating frame
+VA: 0x9da86c0f → PA: 0x00dedc0f
+PAGE FAULT: VA 0x1210cb17 → allocating frame
+VA: 0x1210cb17 → PA: 0x00e55b17
+PAGE FAULT: VA 0xf1a2e14f → allocating frame
+VA: 0xf1a2e14f → PA: 0x0018b14f
+PAGE FAULT: VA 0xa47596f6 → allocating frame
+VA: 0xa47596f6 → PA: 0x00ac46f6
+PAGE FAULT: VA 0xf1ba7901 → allocating frame
+VA: 0xf1ba7901 → PA: 0x003ea901
+PAGE FAULT: VA 0x6c971f0 → allocating frame
+VA: 0x06c971f0 → PA: 0x007671f0
+PAGE FAULT: VA 0xde00bfdb → allocating frame
+VA: 0xde00bfdb → PA: 0x00ffcfdb
+PAGE FAULT: VA 0x95f5637f → allocating frame
+VA: 0x95f5637f → PA: 0x007e237f
+PAGE FAULT: VA 0xa2eb589f → allocating frame
+VA: 0xa2eb589f → PA: 0x0094689f
+PAGE FAULT: VA 0xf0b2edda → allocating frame
+VA: 0xf0b2edda → PA: 0x00c03dda
+PAGE FAULT: VA 0xcd0b0353 → allocating frame
+VA: 0xcd0b0353 → PA: 0x005b7353
+PAGE FAULT: VA 0x93524697 → allocating frame
+VA: 0x93524697 → PA: 0x0017e697
+PAGE FAULT: VA 0xad5ae78b → allocating frame
+VA: 0xad5ae78b → PA: 0x003e178b
+PAGE FAULT: VA 0x635f1ab1 → allocating frame
+VA: 0x635f1ab1 → PA: 0x00e9fab1
+PAGE FAULT: VA 0x92c82ea2 → allocating frame
+VA: 0x92c82ea2 → PA: 0x00cd6ea2
+PAGE FAULT: VA 0xa4ae897b → allocating frame
+VA: 0xa4ae897b → PA: 0x00a6897b
+PAGE FAULT: VA 0x20e56620 → allocating frame
+VA: 0x20e56620 → PA: 0x00807620
+PAGE FAULT: VA 0x75500fa0 → allocating frame
+VA: 0x75500fa0 → PA: 0x00db3fa0
+PAGE FAULT: VA 0xcfab13bc → allocating frame
+VA: 0xcfab13bc → PA: 0x00d873bc
+PAGE FAULT: VA 0x8bad8ab2 → allocating frame
+VA: 0x8bad8ab2 → PA: 0x0025eab2
+PAGE FAULT: VA 0xd2156daa → allocating frame
+VA: 0xd2156daa → PA: 0x00b15daa
+PAGE FAULT: VA 0xf103d664 → allocating frame
+VA: 0xf103d664 → PA: 0x0019e664
+PAGE FAULT: VA 0xa03d950b → allocating frame
+VA: 0xa03d950b → PA: 0x0068950b
+PAGE FAULT: VA 0x62d79f42 → allocating frame
+VA: 0x62d79f42 → PA: 0x00479f42
+PAGE FAULT: VA 0xd2077e40 → allocating frame
+VA: 0xd2077e40 → PA: 0x00d4fe40
+PAGE FAULT: VA 0xf61095a0 → allocating frame
+VA: 0xf61095a0 → PA: 0x00ab55a0
+PAGE FAULT: VA 0xa6c7b4a7 → allocating frame
+VA: 0xa6c7b4a7 → PA: 0x0097d4a7
+PAGE FAULT: VA 0xe7c50f49 → allocating frame
+VA: 0xe7c50f49 → PA: 0x00118f49
+PAGE FAULT: VA 0x34e9442a → allocating frame
+VA: 0x34e9442a → PA: 0x0032842a
+PAGE FAULT: VA 0x321f5e2b → allocating frame
+VA: 0x321f5e2b → PA: 0x00ae9e2b
+PAGE FAULT: VA 0x4622511c → allocating frame
+VA: 0x4622511c → PA: 0x00e7011c
+PAGE FAULT: VA 0x11c1a98c → allocating frame
+VA: 0x11c1a98c → PA: 0x00c1298c
+PAGE FAULT: VA 0x36ef500b → allocating frame
+VA: 0x36ef500b → PA: 0x006c000b
+PAGE FAULT: VA 0x19cc965e → allocating frame
+VA: 0x19cc965e → PA: 0x0038e65e
+PAGE FAULT: VA 0x60940d2d → allocating frame
+VA: 0x60940d2d → PA: 0x00aa4d2d
+PAGE FAULT: VA 0x4aa2f81 → allocating frame
+VA: 0x04aa2f81 → PA: 0x00d71f81
+PAGE FAULT: VA 0x9f97cfc → allocating frame
+VA: 0x09f97cfc → PA: 0x00981cfc
+PAGE FAULT: VA 0x182d69f2 → allocating frame
+VA: 0x182d69f2 → PA: 0x00bce9f2
+PAGE FAULT: VA 0x9e45e2f1 → allocating frame
+VA: 0x9e45e2f1 → PA: 0x00f2f2f1
+PAGE FAULT: VA 0xaed98822 → allocating frame
+VA: 0xaed98822 → PA: 0x00dc2822
+PAGE FAULT: VA 0x56286ad6 → allocating frame
+VA: 0x56286ad6 → PA: 0x00f77ad6
+PAGE FAULT: VA 0x12396b50 → allocating frame
+VA: 0x12396b50 → PA: 0x00ea4b50
+PAGE FAULT: VA 0xa7dd7059 → allocating frame
+VA: 0xa7dd7059 → PA: 0x00b1e059
+PAGE FAULT: VA 0x51a86307 → allocating frame
+VA: 0x51a86307 → PA: 0x00c61307
+PAGE FAULT: VA 0x62a95a5c → allocating frame
+VA: 0x62a95a5c → PA: 0x006a8a5c
+PAGE FAULT: VA 0xd849bf99 → allocating frame
+VA: 0xd849bf99 → PA: 0x00d3bf99
+PAGE FAULT: VA 0xae7e3bc9 → allocating frame
+VA: 0xae7e3bc9 → PA: 0x00a91bc9
+PAGE FAULT: VA 0x5f52659 → allocating frame
+VA: 0x05f52659 → PA: 0x001df659
+PAGE FAULT: VA 0x57332bfd → allocating frame
+VA: 0x57332bfd → PA: 0x00bc1bfd
+PAGE FAULT: VA 0xd08101a1 → allocating frame
+VA: 0xd08101a1 → PA: 0x000961a1
+PAGE FAULT: VA 0x42bce072 → allocating frame
+VA: 0x42bce072 → PA: 0x00180072
+PAGE FAULT: VA 0x4827a268 → allocating frame
+VA: 0x4827a268 → PA: 0x0014f268
+PAGE FAULT: VA 0x7efc4f86 → allocating frame
+VA: 0x7efc4f86 → PA: 0x00b4bf86
+PAGE FAULT: VA 0x1e400cc3 → allocating frame
+VA: 0x1e400cc3 → PA: 0x00e79cc3
+PAGE FAULT: VA 0xb1614339 → allocating frame
+VA: 0xb1614339 → PA: 0x004f2339
+PAGE FAULT: VA 0xb25d5df4 → allocating frame
+VA: 0xb25d5df4 → PA: 0x00c34df4
+PAGE FAULT: VA 0x592c9671 → allocating frame
+VA: 0x592c9671 → PA: 0x006ba671
+PAGE FAULT: VA 0xa10265ec → allocating frame
+VA: 0xa10265ec → PA: 0x008da5ec
+PAGE FAULT: VA 0xefc82c4a → allocating frame
+VA: 0xefc82c4a → PA: 0x00558c4a
+PAGE FAULT: VA 0xe0a2019c → allocating frame
+VA: 0xe0a2019c → PA: 0x00c1a19c
+PAGE FAULT: VA 0xa081d77 → allocating frame
+VA: 0x0a081d77 → PA: 0x006a2d77
+PAGE FAULT: VA 0xbc2d9da3 → allocating frame
+VA: 0xbc2d9da3 → PA: 0x00907da3
+PAGE FAULT: VA 0x6afe82d8 → allocating frame
+VA: 0x6afe82d8 → PA: 0x001002d8
+PAGE FAULT: VA 0xcdb0ed14 → allocating frame
+VA: 0xcdb0ed14 → PA: 0x00d99d14
+PAGE FAULT: VA 0xf7b35bfc → allocating frame
+VA: 0xf7b35bfc → PA: 0x00014bfc
+PAGE FAULT: VA 0x48336af8 → allocating frame
+VA: 0x48336af8 → PA: 0x00eb9af8
+PAGE FAULT: VA 0x8c47e2a3 → allocating frame
+VA: 0x8c47e2a3 → PA: 0x005522a3
+PAGE FAULT: VA 0x2d6cad89 → allocating frame
+VA: 0x2d6cad89 → PA: 0x00e34d89
+PAGE FAULT: VA 0x6c689764 → allocating frame
+VA: 0x6c689764 → PA: 0x00c2b764
+PAGE FAULT: VA 0xc02849c8 → allocating frame
+VA: 0xc02849c8 → PA: 0x003729c8
+PAGE FAULT: VA 0x918a8b97 → allocating frame
+VA: 0x918a8b97 → PA: 0x0006ab97
+PAGE FAULT: VA 0xce8cb8bf → allocating frame
+VA: 0xce8cb8bf → PA: 0x005a98bf
+PAGE FAULT: VA 0x936fcae2 → allocating frame
+VA: 0x936fcae2 → PA: 0x00c20ae2
+PAGE FAULT: VA 0xfd91beb0 → allocating frame
+VA: 0xfd91beb0 → PA: 0x00b18eb0
+PAGE FAULT: VA 0xbb4d4462 → allocating frame
+VA: 0xbb4d4462 → PA: 0x00890462
+PAGE FAULT: VA 0x69a14fef → allocating frame
+VA: 0x69a14fef → PA: 0x00e19fef
+PAGE FAULT: VA 0x20b04623 → allocating frame
+VA: 0x20b04623 → PA: 0x004ba623
+PAGE FAULT: VA 0x5f3c93d1 → allocating frame
+VA: 0x5f3c93d1 → PA: 0x002b83d1
+PAGE FAULT: VA 0x400113f0 → allocating frame
+VA: 0x400113f0 → PA: 0x00d2e3f0
+PAGE FAULT: VA 0xc6c2ffe6 → allocating frame
+VA: 0xc6c2ffe6 → PA: 0x00db1fe6
+PAGE FAULT: VA 0x949e885f → allocating frame
+VA: 0x949e885f → PA: 0x00ad285f
+PAGE FAULT: VA 0x573ee697 → allocating frame
+VA: 0x573ee697 → PA: 0x00ce1697
+PAGE FAULT: VA 0xddfb5a96 → allocating frame
+VA: 0xddfb5a96 → PA: 0x00bdda96
+PAGE FAULT: VA 0xee461cbd → allocating frame
+VA: 0xee461cbd → PA: 0x00218cbd
+PAGE FAULT: VA 0x8fd67edf → allocating frame
+VA: 0x8fd67edf → PA: 0x00a8aedf
+PAGE FAULT: VA 0xdbc0f024 → allocating frame
+VA: 0xdbc0f024 → PA: 0x00ec3024
+PAGE FAULT: VA 0x3d14af0b → allocating frame
+VA: 0x3d14af0b → PA: 0x0072ef0b
+PAGE FAULT: VA 0x6dd28d70 → allocating frame
+VA: 0x6dd28d70 → PA: 0x001a0d70
+PAGE FAULT: VA 0xae0a4eb6 → allocating frame
+VA: 0xae0a4eb6 → PA: 0x00f61eb6
+PAGE FAULT: VA 0xc039160c → allocating frame
+VA: 0xc039160c → PA: 0x00c2660c
+PAGE FAULT: VA 0xbd6aa916 → allocating frame
+VA: 0xbd6aa916 → PA: 0x00611916
+PAGE FAULT: VA 0xc129b8d8 → allocating frame
+VA: 0xc129b8d8 → PA: 0x00a708d8
+PAGE FAULT: VA 0x3cfd0b62 → allocating frame
+VA: 0x3cfd0b62 → PA: 0x009bdb62
+PAGE FAULT: VA 0x1a665368 → allocating frame
+VA: 0x1a665368 → PA: 0x00700368
+PAGE FAULT: VA 0x60b2d71d → allocating frame
+VA: 0x60b2d71d → PA: 0x003c971d
+PAGE FAULT: VA 0xe70db510 → allocating frame
+VA: 0xe70db510 → PA: 0x00fcc510
+PAGE FAULT: VA 0x88c9af70 → allocating frame
+VA: 0x88c9af70 → PA: 0x00684f70
+PAGE FAULT: VA 0x8158383d → allocating frame
+VA: 0x8158383d → PA: 0x002a483d
+PAGE FAULT: VA 0x7f1ea253 → allocating frame
+VA: 0x7f1ea253 → PA: 0x00cc6253
+PAGE FAULT: VA 0xd392b76f → allocating frame
+VA: 0xd392b76f → PA: 0x006da76f
+PAGE FAULT: VA 0x63be02d8 → allocating frame
+VA: 0x63be02d8 → PA: 0x0071d2d8
+PAGE FAULT: VA 0x51eec555 → allocating frame
+VA: 0x51eec555 → PA: 0x006b1555
+PAGE FAULT: VA 0x4c31d18c → allocating frame
+VA: 0x4c31d18c → PA: 0x0026118c
+PAGE FAULT: VA 0xe54102ba → allocating frame
+VA: 0xe54102ba → PA: 0x000162ba
+PAGE FAULT: VA 0x19989c12 → allocating frame
+VA: 0x19989c12 → PA: 0x00ae3c12
+PAGE FAULT: VA 0x63a2b8b0 → allocating frame
+VA: 0x63a2b8b0 → PA: 0x000b98b0
+PAGE FAULT: VA 0xdb13663 → allocating frame
+VA: 0x0db13663 → PA: 0x004f7663
+PAGE FAULT: VA 0x2c6418b → allocating frame
+VA: 0x02c6418b → PA: 0x005ff18b
+PAGE FAULT: VA 0xf562f9bc → allocating frame
+VA: 0xf562f9bc → PA: 0x000209bc
+PAGE FAULT: VA 0xe7c71ce8 → allocating frame
+VA: 0xe7c71ce8 → PA: 0x00fecce8
+PAGE FAULT: VA 0xd8de5f92 → allocating frame
+VA: 0xd8de5f92 → PA: 0x00b77f92
+PAGE FAULT: VA 0x175e904b → allocating frame
+VA: 0x175e904b → PA: 0x001ad04b
+PAGE FAULT: VA 0x5adb1108 → allocating frame
+VA: 0x5adb1108 → PA: 0x00a5b108
+PAGE FAULT: VA 0x51be89c6 → allocating frame
+VA: 0x51be89c6 → PA: 0x004019c6
+PAGE FAULT: VA 0xf4f0e71b → allocating frame
+VA: 0xf4f0e71b → PA: 0x0079071b
+PAGE FAULT: VA 0xf33742cd → allocating frame
+VA: 0xf33742cd → PA: 0x006b22cd
+PAGE FAULT: VA 0xad40cade → allocating frame
+VA: 0xad40cade → PA: 0x00b42ade
+PAGE FAULT: VA 0xf35afd7f → allocating frame
+VA: 0xf35afd7f → PA: 0x002c7d7f
+PAGE FAULT: VA 0x7b867e33 → allocating frame
+VA: 0x7b867e33 → PA: 0x0070ae33
+PAGE FAULT: VA 0x92ccd352 → allocating frame
+VA: 0x92ccd352 → PA: 0x00782352
+PAGE FAULT: VA 0x7e36edf9 → allocating frame
+VA: 0x7e36edf9 → PA: 0x00b34df9
+PAGE FAULT: VA 0xa1c0156e → allocating frame
+VA: 0xa1c0156e → PA: 0x0014856e
+PAGE FAULT: VA 0x1552208f → allocating frame
+VA: 0x1552208f → PA: 0x0062208f
+PAGE FAULT: VA 0x72cd5374 → allocating frame
+VA: 0x72cd5374 → PA: 0x00ed4374
+PAGE FAULT: VA 0x1779ec44 → allocating frame
+VA: 0x1779ec44 → PA: 0x007dac44
+PAGE FAULT: VA 0x4b0fdc62 → allocating frame
+VA: 0x4b0fdc62 → PA: 0x001c0c62
+PAGE FAULT: VA 0x9a39918b → allocating frame
+VA: 0x9a39918b → PA: 0x0047618b
+PAGE FAULT: VA 0x54235c18 → allocating frame
+VA: 0x54235c18 → PA: 0x000e3c18
+PAGE FAULT: VA 0x8dbf7bb3 → allocating frame
+VA: 0x8dbf7bb3 → PA: 0x001c7bb3
+PAGE FAULT: VA 0xac2a2b7a → allocating frame
+VA: 0xac2a2b7a → PA: 0x0080ab7a
+PAGE FAULT: VA 0x367555d4 → allocating frame
+VA: 0x367555d4 → PA: 0x001275d4
+PAGE FAULT: VA 0xc09b9de3 → allocating frame
+VA: 0xc09b9de3 → PA: 0x00c2dde3
+PAGE FAULT: VA 0xf239ce34 → allocating frame
+VA: 0xf239ce34 → PA: 0x00a0be34
+PAGE FAULT: VA 0xcaa4ec96 → allocating frame
+VA: 0xcaa4ec96 → PA: 0x0061dc96
+PAGE FAULT: VA 0xc803048f → allocating frame
+VA: 0xc803048f → PA: 0x000af48f
+PAGE FAULT: VA 0xca246a38 → allocating frame
+VA: 0xca246a38 → PA: 0x003b3a38
+PAGE FAULT: VA 0x1d0c0426 → allocating frame
+VA: 0x1d0c0426 → PA: 0x00f8c426
+PAGE FAULT: VA 0x1759486c → allocating frame
+VA: 0x1759486c → PA: 0x00b0b86c
+PAGE FAULT: VA 0xee515eb4 → allocating frame
+VA: 0xee515eb4 → PA: 0x00574eb4
+PAGE FAULT: VA 0x7e925429 → allocating frame
+VA: 0x7e925429 → PA: 0x0088f429
+PAGE FAULT: VA 0xf96854b9 → allocating frame
+VA: 0xf96854b9 → PA: 0x005274b9
+PAGE FAULT: VA 0xebc2ba6 → allocating frame
+VA: 0x0ebc2ba6 → PA: 0x00526ba6
+PAGE FAULT: VA 0xfef5598d → allocating frame
+VA: 0xfef5598d → PA: 0x00c0998d
+PAGE FAULT: VA 0x8cadecde → allocating frame
+VA: 0x8cadecde → PA: 0x00addcde
+PAGE FAULT: VA 0xe4d9279 → allocating frame
+VA: 0x0e4d9279 → PA: 0x000f9279
+PAGE FAULT: VA 0x71082484 → allocating frame
+VA: 0x71082484 → PA: 0x00988484
+PAGE FAULT: VA 0xbcae5ca2 → allocating frame
+VA: 0xbcae5ca2 → PA: 0x006bfca2
+PAGE FAULT: VA 0xe34094d6 → allocating frame
+VA: 0xe34094d6 → PA: 0x00f744d6
+PAGE FAULT: VA 0x8bc122dc → allocating frame
+VA: 0x8bc122dc → PA: 0x006bc2dc
+PAGE FAULT: VA 0x59d590ea → allocating frame
+VA: 0x59d590ea → PA: 0x0005a0ea
+PAGE FAULT: VA 0xb4b15f4a → allocating frame
+VA: 0xb4b15f4a → PA: 0x00d45f4a
+PAGE FAULT: VA 0x1df81a91 → allocating frame
+VA: 0x1df81a91 → PA: 0x007eba91
+PAGE FAULT: VA 0xf7f992ee → allocating frame
+VA: 0xf7f992ee → PA: 0x00a052ee
+PAGE FAULT: VA 0x249b1a4b → allocating frame
+VA: 0x249b1a4b → PA: 0x00824a4b
+PAGE FAULT: VA 0xb022bc08 → allocating frame
+VA: 0xb022bc08 → PA: 0x001efc08
+PAGE FAULT: VA 0xc2f25c49 → allocating frame
+VA: 0xc2f25c49 → PA: 0x009c4c49
+PAGE FAULT: VA 0xd64343b9 → allocating frame
+VA: 0xd64343b9 → PA: 0x00adc3b9
+PAGE FAULT: VA 0x9e4389eb → allocating frame
+VA: 0x9e4389eb → PA: 0x0069b9eb
+PAGE FAULT: VA 0xddeb1b90 → allocating frame
+VA: 0xddeb1b90 → PA: 0x0072db90
+PAGE FAULT: VA 0x19e32cfc → allocating frame
+VA: 0x19e32cfc → PA: 0x0062ccfc
+PAGE FAULT: VA 0xd6a6ace5 → allocating frame
+VA: 0xd6a6ace5 → PA: 0x00f2bce5
+PAGE FAULT: VA 0x15880606 → allocating frame
+VA: 0x15880606 → PA: 0x00951606
+PAGE FAULT: VA 0x6d1454ad → allocating frame
+VA: 0x6d1454ad → PA: 0x00b724ad
+PAGE FAULT: VA 0xb372b68c → allocating frame
+VA: 0xb372b68c → PA: 0x006d768c
+PAGE FAULT: VA 0x38fac4a7 → allocating frame
+VA: 0x38fac4a7 → PA: 0x00b104a7
+PAGE FAULT: VA 0x12a098a9 → allocating frame
+VA: 0x12a098a9 → PA: 0x008d18a9
+PAGE FAULT: VA 0x658af588 → allocating frame
+VA: 0x658af588 → PA: 0x0093d588
+PAGE FAULT: VA 0xd2656bb1 → allocating frame
+VA: 0xd2656bb1 → PA: 0x003cbbb1
+PAGE FAULT: VA 0xe4535b1a → allocating frame
+VA: 0xe4535b1a → PA: 0x00595b1a
+PAGE FAULT: VA 0xb4cc4a79 → allocating frame
+VA: 0xb4cc4a79 → PA: 0x00c56a79
+PAGE FAULT: VA 0x2587e4c1 → allocating frame
+VA: 0x2587e4c1 → PA: 0x006024c1
+PAGE FAULT: VA 0x14d34604 → allocating frame
+VA: 0x14d34604 → PA: 0x00ab1604
+PAGE FAULT: VA 0x8369581c → allocating frame
+VA: 0x8369581c → PA: 0x0010b81c
+PAGE FAULT: VA 0x15b7eca4 → allocating frame
+VA: 0x15b7eca4 → PA: 0x007cbca4
+PAGE FAULT: VA 0x3bb4d5a5 → allocating frame
+VA: 0x3bb4d5a5 → PA: 0x009e35a5
+PAGE FAULT: VA 0xfc946952 → allocating frame
+VA: 0xfc946952 → PA: 0x0042a952
+PAGE FAULT: VA 0x94d06e87 → allocating frame
+VA: 0x94d06e87 → PA: 0x00a01e87
+PAGE FAULT: VA 0x5fd035ef → allocating frame
+VA: 0x5fd035ef → PA: 0x00fc05ef
+PAGE FAULT: VA 0xdcf6a56c → allocating frame
+VA: 0xdcf6a56c → PA: 0x00d8656c
+PAGE FAULT: VA 0x5ee26740 → allocating frame
+VA: 0x5ee26740 → PA: 0x00797740
+PAGE FAULT: VA 0xe15f4555 → allocating frame
+VA: 0xe15f4555 → PA: 0x001a8555
+PAGE FAULT: VA 0xd013a1f3 → allocating frame
+VA: 0xd013a1f3 → PA: 0x00ce91f3
+PAGE FAULT: VA 0x3c976690 → allocating frame
+VA: 0x3c976690 → PA: 0x00f87690
+PAGE FAULT: VA 0xf27ee1fe → allocating frame
+VA: 0xf27ee1fe → PA: 0x007571fe
+PAGE FAULT: VA 0xe85e9d46 → allocating frame
+VA: 0xe85e9d46 → PA: 0x0099dd46
+PAGE FAULT: VA 0xfc6a90d8 → allocating frame
+VA: 0xfc6a90d8 → PA: 0x007d80d8
+PAGE FAULT: VA 0x9786052c → allocating frame
+VA: 0x9786052c → PA: 0x001b552c
+PAGE FAULT: VA 0xc0dd6483 → allocating frame
+VA: 0xc0dd6483 → PA: 0x00d1f483
+PAGE FAULT: VA 0x59a7e723 → allocating frame
+VA: 0x59a7e723 → PA: 0x00e46723
+PAGE FAULT: VA 0x60528c45 → allocating frame
+VA: 0x60528c45 → PA: 0x000a0c45
+PAGE FAULT: VA 0xb54b5cfb → allocating frame
+VA: 0xb54b5cfb → PA: 0x00c32cfb
+PAGE FAULT: VA 0x15604d9e → allocating frame
+VA: 0x15604d9e → PA: 0x00297d9e
+PAGE FAULT: VA 0x7b4e8712 → allocating frame
+VA: 0x7b4e8712 → PA: 0x00d5a712
+PAGE FAULT: VA 0xc6f319bc → allocating frame
+VA: 0xc6f319bc → PA: 0x0074e9bc
+PAGE FAULT: VA 0x60c3cb6b → allocating frame
+VA: 0x60c3cb6b → PA: 0x0049fb6b
+PAGE FAULT: VA 0x8ef394b5 → allocating frame
+VA: 0x8ef394b5 → PA: 0x00a614b5
+PAGE FAULT: VA 0xb48068a6 → allocating frame
+VA: 0xb48068a6 → PA: 0x008048a6
+PAGE FAULT: VA 0x6c99d05a → allocating frame
+VA: 0x6c99d05a → PA: 0x0038a05a
+PAGE FAULT: VA 0x3fac62c9 → allocating frame
+VA: 0x3fac62c9 → PA: 0x001b92c9
+PAGE FAULT: VA 0xe806d759 → allocating frame
+VA: 0xe806d759 → PA: 0x00d82759
+PAGE FAULT: VA 0x548b6e12 → allocating frame
+VA: 0x548b6e12 → PA: 0x001fce12
+PAGE FAULT: VA 0x1c777026 → allocating frame
+VA: 0x1c777026 → PA: 0x00c4e026
+PAGE FAULT: VA 0x6f383c7d → allocating frame
+VA: 0x6f383c7d → PA: 0x00bb6c7d
+PAGE FAULT: VA 0x7e1cadc2 → allocating frame
+VA: 0x7e1cadc2 → PA: 0x000bddc2
+PAGE FAULT: VA 0x40f150ac → allocating frame
+VA: 0x40f150ac → PA: 0x0069c0ac
+PAGE FAULT: VA 0x2e8128c → allocating frame
+VA: 0x02e8128c → PA: 0x0057f28c
+PAGE FAULT: VA 0x67bb52f1 → allocating frame
+VA: 0x67bb52f1 → PA: 0x004a32f1
+PAGE FAULT: VA 0x77fa24db → allocating frame
+VA: 0x77fa24db → PA: 0x008284db
+PAGE FAULT: VA 0x924c0e7d → allocating frame
+VA: 0x924c0e7d → PA: 0x00378e7d
+PAGE FAULT: VA 0xe69e439 → allocating frame
+VA: 0x0e69e439 → PA: 0x0029d439
+PAGE FAULT: VA 0xbdb07693 → allocating frame
+VA: 0xbdb07693 → PA: 0x00464693
+PAGE FAULT: VA 0x1e6ad9db → allocating frame
+VA: 0x1e6ad9db → PA: 0x00bb49db
+PAGE FAULT: VA 0xc466e1c7 → allocating frame
+VA: 0xc466e1c7 → PA: 0x005821c7
+PAGE FAULT: VA 0x1e16333c → allocating frame
+VA: 0x1e16333c → PA: 0x0033333c
+PAGE FAULT: VA 0xd2a2637e → allocating frame
+VA: 0xd2a2637e → PA: 0x0097f37e
+PAGE FAULT: VA 0xa632a568 → allocating frame
+VA: 0xa632a568 → PA: 0x0064e568
+PAGE FAULT: VA 0xbe84a7a6 → allocating frame
+VA: 0xbe84a7a6 → PA: 0x001887a6
+PAGE FAULT: VA 0xbefccc00 → allocating frame
+VA: 0xbefccc00 → PA: 0x00850c00
+PAGE FAULT: VA 0xae589982 → allocating frame
+VA: 0xae589982 → PA: 0x00b98982
+PAGE FAULT: VA 0x9557a7cc → allocating frame
+VA: 0x9557a7cc → PA: 0x002a97cc
+PAGE FAULT: VA 0x3ccd395b → allocating frame
+VA: 0x3ccd395b → PA: 0x004ae95b
+PAGE FAULT: VA 0xf650f0bd → allocating frame
+VA: 0xf650f0bd → PA: 0x00cd80bd
+PAGE FAULT: VA 0x667501f8 → allocating frame
+VA: 0x667501f8 → PA: 0x00b551f8
+PAGE FAULT: VA 0x5ff784be → allocating frame
+VA: 0x5ff784be → PA: 0x00e514be
+PAGE FAULT: VA 0x7a4b85fb → allocating frame
+VA: 0x7a4b85fb → PA: 0x00d105fb
+PAGE FAULT: VA 0x49246d70 → allocating frame
+VA: 0x49246d70 → PA: 0x00686d70
+PAGE FAULT: VA 0x15385d98 → allocating frame
+VA: 0x15385d98 → PA: 0x00d02d98
+PAGE FAULT: VA 0xde5c8337 → allocating frame
+VA: 0xde5c8337 → PA: 0x00680337
+PAGE FAULT: VA 0x874343a0 → allocating frame
+VA: 0x874343a0 → PA: 0x001283a0
+PAGE FAULT: VA 0x393d93a5 → allocating frame
+VA: 0x393d93a5 → PA: 0x004ac3a5
+PAGE FAULT: VA 0x6fb3b474 → allocating frame
+VA: 0x6fb3b474 → PA: 0x004ea474
+PAGE FAULT: VA 0xf695c085 → allocating frame
+VA: 0xf695c085 → PA: 0x009e2085
+PAGE FAULT: VA 0xcd570839 → allocating frame
+VA: 0xcd570839 → PA: 0x00bb0839
+PAGE FAULT: VA 0x31c8e2b → allocating frame
+VA: 0x031c8e2b → PA: 0x007f8e2b
+PAGE FAULT: VA 0xfa57b2ac → allocating frame
+VA: 0xfa57b2ac → PA: 0x006e72ac
+PAGE FAULT: VA 0xf849fa9f → allocating frame
+VA: 0xf849fa9f → PA: 0x0013da9f
+PAGE FAULT: VA 0x8e5658ac → allocating frame
+VA: 0x8e5658ac → PA: 0x00cc98ac
+PAGE FAULT: VA 0xb0c873c → allocating frame
+VA: 0x0b0c873c → PA: 0x0059a73c
+PAGE FAULT: VA 0x529b932e → allocating frame
+VA: 0x529b932e → PA: 0x0090b32e
+PAGE FAULT: VA 0xe421f494 → allocating frame
+VA: 0xe421f494 → PA: 0x00280494
+PAGE FAULT: VA 0xb1c504f → allocating frame
+VA: 0x0b1c504f → PA: 0x002be04f
+PAGE FAULT: VA 0x87176b75 → allocating frame
+VA: 0x87176b75 → PA: 0x00242b75
+PAGE FAULT: VA 0xecb56cd4 → allocating frame
+VA: 0xecb56cd4 → PA: 0x00f24cd4
+PAGE FAULT: VA 0xfe32f0ca → allocating frame
+VA: 0xfe32f0ca → PA: 0x008220ca
+PAGE FAULT: VA 0xeb4b2afb → allocating frame
+VA: 0xeb4b2afb → PA: 0x002c3afb
+PAGE FAULT: VA 0x12e454e4 → allocating frame
+VA: 0x12e454e4 → PA: 0x00b174e4
+PAGE FAULT: VA 0x40c3f6a3 → allocating frame
+VA: 0x40c3f6a3 → PA: 0x001576a3
+PAGE FAULT: VA 0x8dc964e2 → allocating frame
+VA: 0x8dc964e2 → PA: 0x00eea4e2
+PAGE FAULT: VA 0xb2067692 → allocating frame
+VA: 0xb2067692 → PA: 0x001cd692
+PAGE FAULT: VA 0xf8243613 → allocating frame
+VA: 0xf8243613 → PA: 0x00621613
+PAGE FAULT: VA 0x134fadb8 → allocating frame
+VA: 0x134fadb8 → PA: 0x00f4bdb8
+PAGE FAULT: VA 0x85e9bd91 → allocating frame
+VA: 0x85e9bd91 → PA: 0x008d2d91
+PAGE FAULT: VA 0x2a8d182e → allocating frame
+VA: 0x2a8d182e → PA: 0x0089682e
+PAGE FAULT: VA 0xa12044e8 → allocating frame
+VA: 0xa12044e8 → PA: 0x00f084e8
+PAGE FAULT: VA 0x3780cd30 → allocating frame
+VA: 0x3780cd30 → PA: 0x00cb0d30
+PAGE FAULT: VA 0xb21c960d → allocating frame
+VA: 0xb21c960d → PA: 0x00c6560d
+PAGE FAULT: VA 0x4b63f48e → allocating frame
+VA: 0x4b63f48e → PA: 0x008ff48e
+PAGE FAULT: VA 0x745ccd9e → allocating frame
+VA: 0x745ccd9e → PA: 0x00780d9e
+PAGE FAULT: VA 0xfeeece00 → allocating frame
+VA: 0xfeeece00 → PA: 0x009d0e00
+PAGE FAULT: VA 0xa0a7a574 → allocating frame
+VA: 0xa0a7a574 → PA: 0x001b4574
+PAGE FAULT: VA 0xb269ae35 → allocating frame
+VA: 0xb269ae35 → PA: 0x004cae35
+PAGE FAULT: VA 0x95959f75 → allocating frame
+VA: 0x95959f75 → PA: 0x00ff4f75
+PAGE FAULT: VA 0x625b0d02 → allocating frame
+VA: 0x625b0d02 → PA: 0x00fd4d02
+PAGE FAULT: VA 0xe6b24a8f → allocating frame
+VA: 0xe6b24a8f → PA: 0x00f81a8f
+PAGE FAULT: VA 0xbcb2a1d6 → allocating frame
+VA: 0xbcb2a1d6 → PA: 0x00d741d6
+PAGE FAULT: VA 0xba25fb8 → allocating frame
+VA: 0x0ba25fb8 → PA: 0x00efbfb8
+PAGE FAULT: VA 0xea4e1bca → allocating frame
+VA: 0xea4e1bca → PA: 0x00c0fbca
+PAGE FAULT: VA 0x47ed340b → allocating frame
+VA: 0x47ed340b → PA: 0x009da40b
+PAGE FAULT: VA 0xf56d8549 → allocating frame
+VA: 0xf56d8549 → PA: 0x00ccd549
+PAGE FAULT: VA 0xf34e2adf → allocating frame
+VA: 0xf34e2adf → PA: 0x009abadf
+PAGE FAULT: VA 0xed02b0f → allocating frame
+VA: 0x0ed02b0f → PA: 0x000e9b0f
+PAGE FAULT: VA 0xe3e853c7 → allocating frame
+VA: 0xe3e853c7 → PA: 0x002e03c7
+PAGE FAULT: VA 0x64ff6165 → allocating frame
+VA: 0x64ff6165 → PA: 0x00d64165
+PAGE FAULT: VA 0x74a5ebcb → allocating frame
+VA: 0x74a5ebcb → PA: 0x003cdbcb
+PAGE FAULT: VA 0x1b545d97 → allocating frame
+VA: 0x1b545d97 → PA: 0x00454d97
+PAGE FAULT: VA 0x9ec1029b → allocating frame
+VA: 0x9ec1029b → PA: 0x00d3829b
+PAGE FAULT: VA 0x55edd174 → allocating frame
+VA: 0x55edd174 → PA: 0x007a0174
+PAGE FAULT: VA 0x47027407 → allocating frame
+VA: 0x47027407 → PA: 0x00303407
+PAGE FAULT: VA 0x2b702479 → allocating frame
+VA: 0x2b702479 → PA: 0x003ab479
+PAGE FAULT: VA 0x3028b55b → allocating frame
+VA: 0x3028b55b → PA: 0x0091e55b
+PAGE FAULT: VA 0xa597daa3 → allocating frame
+VA: 0xa597daa3 → PA: 0x00290aa3
+PAGE FAULT: VA 0x76b4f059 → allocating frame
+VA: 0x76b4f059 → PA: 0x00d61059
+PAGE FAULT: VA 0x63658e87 → allocating frame
+VA: 0x63658e87 → PA: 0x003f0e87
+PAGE FAULT: VA 0x5a754ab9 → allocating frame
+VA: 0x5a754ab9 → PA: 0x0057aab9
+PAGE FAULT: VA 0x3ab99d3b → allocating frame
+VA: 0x3ab99d3b → PA: 0x0095dd3b
+PAGE FAULT: VA 0x956a7cb1 → allocating frame
+VA: 0x956a7cb1 → PA: 0x00d5ecb1
+PAGE FAULT: VA 0x4414821b → allocating frame
+VA: 0x4414821b → PA: 0x00eba21b
+PAGE FAULT: VA 0x13e66adb → allocating frame
+VA: 0x13e66adb → PA: 0x000ffadb
+PAGE FAULT: VA 0x5c3f9364 → allocating frame
+VA: 0x5c3f9364 → PA: 0x003a4364
+PAGE FAULT: VA 0xf971f028 → allocating frame
+VA: 0xf971f028 → PA: 0x00e15028
+PAGE FAULT: VA 0x428c12e3 → allocating frame
+VA: 0x428c12e3 → PA: 0x003472e3
+PAGE FAULT: VA 0xfc784ebf → allocating frame
+VA: 0xfc784ebf → PA: 0x00dfeebf
+PAGE FAULT: VA 0x7407979a → allocating frame
+VA: 0x7407979a → PA: 0x009f679a
+
+=== SUMMARY ===
+Total Addresses: 3e8
+Page Faults: 21d
+Translation Time: 872 µs
+TLB Hits: 54, Misses: 394, Hit Rate: 8.40%
